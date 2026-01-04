@@ -1,0 +1,9 @@
+pl\lista\shoppinglist\model\ShoppingList.class
+pl\lista\shoppinglist\service\ShoppingListService.class
+pl\lista\shoppinglist\ShoppingListApplication.class
+pl\lista\shoppinglist\model\Product.class
+pl\lista\shoppinglist\controller\ShoppingListController.class
+pl\lista\shoppinglist\service\ProductService.class
+pl\lista\shoppinglist\repository\ProductRepository.class
+pl\lista\shoppinglist\controller\ProductController.class
+pl\lista\shoppinglist\repository\ShoppingListRepository.class
